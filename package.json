@@ -1,5 +1,5 @@
 {
-  "name": "@agentwebprotocol/mcp-server",
+  "name": "awp-mcp-server",
   "version": "0.1.0",
   "description": "MCP server that gives AI assistants native access to the Agent Web Protocol spec, validator, and generator",
   "main": "src/index.js",

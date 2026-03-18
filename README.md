@@ -13,7 +13,7 @@ Add to your Claude Code MCP configuration (`~/.claude/mcp.json`):
   "mcpServers": {
     "awp": {
       "command": "npx",
-      "args": ["@agentwebprotocol/mcp-server"]
+      "args": ["awp-mcp-server"]
     }
   }
 }
